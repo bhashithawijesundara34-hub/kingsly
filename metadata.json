@@ -1,0 +1,5 @@
+{
+  "name": "Cricket Batter Challenge",
+  "description": "A simple and fun cricket batting game. Use the 'w, a, s, d' keys to move your batsman and press the 'space' key to swing your bat and score runs. Try to get the highest score before you run out of wickets!",
+  "requestFramePermissions": []
+}
